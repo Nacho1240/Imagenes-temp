@@ -21,9 +21,9 @@ Evaluación: demostración grupal 50 % · **interrogación individual 50 %**. No
 ```
 Tarea3_Apellido1_Apellido2_Apellido3.ipynb   # Tarea3_base.ipynb con el reparto marcado (renombrar con los apellidos)
 imagenes/
-├── cambios/        # set común: pares facil, medio, dificil (del profesor, no tocar)
+├── cambios/        # set común: pares facil y medio (del profesor, no tocar)
 ├── panorama/       # set común: panorama de 3 fotos (del profesor, no tocar)
-└── propias/        # nuestras fotos: ≥1 par de cambios + 1 panorama de 3 fotos
+└── propias/        # nuestras fotos: par de cambios antes/despues.jpeg (= nivel dificil) + panorama de 3 fotos
 entrega/            # NO se sube al repo: propias.zip y video de respaldo
 ```
 
@@ -60,7 +60,7 @@ Escriban su nombre en la tabla:
 
 ### ⚠️ Avisos sobre el cuaderno base
 
-- **Falta el par `dificil`** del set común: en `imagenes/cambios/` solo vienen `facil` y `medio`, pero `PARES` busca los tres. Pedírselo al profesor; mientras tanto, quitar `"dificil"` de la lista para que las tablas corran.
+- **El par `dificil` es nuestro par propio** (confirmado con el profesor): `imagenes/cambios/` solo trae `facil` y `medio`, y `PARES["dificil"]` apunta a `imagenes/propias/antes.jpeg` y `despues.jpeg`. Persona 2 debe subirlas con esos nombres.
 - **`panorama` debe agregar la clave `"par"`** a cada fila (por ejemplo `"1a2"` y `"3a2"`): `app_panorama` la lee con `f['par']`, aunque el enunciado no lo menciona.
 - El texto del cuaderno dice `panorama/{1,2,3}.jpg`, pero los archivos y el código usan **`.jpeg`**.
 
