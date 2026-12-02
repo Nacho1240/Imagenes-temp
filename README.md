@@ -13,7 +13,7 @@ En las dos el usuario elige el método de emparejamiento (SIFT, ORB o DISK + Lig
 ## Contenido del repositorio
 
 ```
-Tarea3_Apellido1_Apellido2_Apellido3.ipynb   cuaderno (renombrar con los apellidos antes de entregar)
+Tarea3_Elizondo_Gonzalez_Fuentes.ipynb   cuaderno ejecutado en Colab con GPU, con sus salidas
 imagenes/
 ├── cambios/     set común: pares facil y medio
 ├── panorama/    set común: panorama de 3 fotos (1.jpeg, 2.jpeg, 3.jpeg)
@@ -44,7 +44,7 @@ Para la entrega, el cuaderno se descarga desde Colab con las salidas guardadas.
 
 ## Entregables
 
-1. Cuaderno `Tarea3_Apellido1_Apellido2_Apellido3.ipynb`, ejecutado completo y con las salidas, incluidas las tres tablas.
+1. Cuaderno `Tarea3_Elizondo_Gonzalez_Fuentes.ipynb`, ejecutado completo y con las salidas, incluidas las tres tablas.
 2. La carpeta `imagenes/propias/` comprimida en un `.zip`.
 3. Video de respaldo de hasta 2 minutos, grabado con el teléfono, con las dos apps funcionando.
 
