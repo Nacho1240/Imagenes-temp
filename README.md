@@ -7,9 +7,6 @@ Dos aplicaciones web hechas con Gradio que comparten el mismo núcleo: puntos de
 
 En las dos el usuario elige el método de emparejamiento (SIFT, ORB o DISK + LightGlue) y la app muestra los pares que respetan la homografía y sus medidas.
 
-**Entrega:** martes 1 de diciembre, 23:59.
-**Demostración e interrogación:** jueves 3 de diciembre, en clases. La demostración es grupal y vale 50 %, la interrogación es individual y vale el otro 50 %. No hay informe.
-
 ## Contenido del repositorio
 
 ```
@@ -49,24 +46,3 @@ Para la entrega, el cuaderno se descarga desde Colab con las salidas guardadas.
 3. Video de respaldo de hasta 2 minutos, grabado con el teléfono, con las dos apps funcionando.
 
 El zip y el video se guardan en `entrega/`, que está en el `.gitignore`.
-
-## Para la demo y la interrogación
-
-El profesor puede preguntarle a cualquiera sobre cualquier parte, así que los tres tenemos que manejar todo el flujo. Los temas que marca el enunciado son:
-
-- El flujo completo: detectar, describir, emparejar, RANSAC y homografía.
-- La prueba de razón de Lowe, por qué SIFT usa L2 y ORB Hamming, y qué cambia con el método aprendido.
-- Por qué muchos inliers no garantizan una buena alineación, y por qué el error de los inliers queda bajo el umbral de RANSAC.
-- Casos de fracaso: paralaje, iluminación, poca textura y ángulo. En nuestros resultados, el par medio no tiene cambios reales y aun así se detectan cajas, y el panorama propio muestra fantasmas en los árboles por paralaje.
-- Cómo leer cada tabla.
-
-Antes del jueves:
-
-- [ ] El cuaderno corre en Colab de principio a fin.
-- [ ] El enlace de Gradio abre en el teléfono y se puede proyectar.
-- [ ] Ensayar la demo en vivo con escenas que tengan textura (libros, papeles, objetos con letras).
-- [ ] Tener el video de respaldo a mano.
-
-## Git
-
-Antes de trabajar, `git pull`. El cuaderno se sube sin salidas mientras se edita, para evitar conflictos, y solo la versión final va con salidas.
